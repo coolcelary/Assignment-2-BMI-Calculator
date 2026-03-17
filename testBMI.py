@@ -68,4 +68,4 @@ def runTests():
     testObese()
 
 
-run_all_tests()
+runTests()
